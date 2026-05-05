@@ -114,6 +114,7 @@ onUnmounted(() => {
     overflow: hidden;
     /* Tanpa radius besar agar full width terasa modern */
     border-radius: 0; 
+    width: 100%;
 }
 
 .slider {
